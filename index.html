@@ -1,0 +1,51 @@
+<!DOCTYPE>
+<html>
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <title>To-do List</title>
+      
+      <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+    <nav>
+      <h2>To-do List</h2>
+    </nav>
+    
+    <div class="container-inner">
+      <div class="card">
+        
+        <p class ="dis">Add to-do list</p>
+        
+        <button class= "addButton" popovertarget="popch" >Click to Add
+        </button>
+        
+        <div id= "popch" popover>
+          
+          <form>
+            <input class= "inputArea" type="text" placeholder="input todo & note"
+            required/>
+            
+            <button class = "addToList"
+            onclick="todo()"
+            >Add</button>
+            
+          </form>
+        </div>
+      </div>
+      
+      <div class="showList">
+        
+        <p class="listDis">note. Once you add a to-do item, it appears here.</p>
+        
+      </div>
+      
+    </div>
+    
+    <script src = "main.js"></script>
+    
+  </body>
+</html>
+

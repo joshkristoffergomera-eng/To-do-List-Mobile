@@ -1,0 +1,147 @@
+body {
+    margin:0px;
+}
+
+nav{
+    background: linear-gradient(
+     45deg, #F4CE5F, #FF6300 );
+    width: 360px;
+}
+
+h2{
+    font-size: 20px;
+    font-style: oblique;
+    padding: 3px;
+    margin: 0px;
+}
+
+.container-inner{
+    background:#F5E6C8;
+    margin:0px;
+    height: 638px;
+    width: 360px;
+}
+
+.card{
+    margin: 0px;
+    padding:
+    5px;
+    background: linear-gradient(
+     45deg, #F4CE5F, #FF6300 );
+    position: relative;
+    left: 28%;
+    top: 30px;
+    width: 150px;
+    border: none;
+    border-radius: 10px;
+}
+
+.dis{
+    margin: 3px;
+    color: rgb(44, 44, 44);
+    position: relative;
+    left: 16%;
+}
+
+.addButton{
+    margin: 5px;
+    padding: 10px 15px 10px 15px;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    left: 12%;
+}
+
+.addButton:focus {
+    background: green;
+    color:white;
+}
+
+#popch{
+    border: none;
+    position: relative;
+    bottom: 35%;
+    border-radius: 5px;
+    background: linear-gradient(
+     -45deg, #F4CE5F, #FF6300 );
+}
+
+.inputArea{
+    width: 95%;
+    padding: 12px;
+    margin: 5px;
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    border-bottom-color: black ;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.inputArea:focus {
+    border: none;
+}
+
+.addToList{
+    width: 120px;
+    padding: 15px 30px 15px 30px;
+    border: none;
+    border-radius: 30px;
+    position: relative;
+    left: 99px;
+    top: 5px;
+}
+
+[popover]::backdrop{
+    background: rgb(0, 0, 0, .2);
+    backdrop-filter: blur(3px);
+    transition: all 0.40s ease;
+}
+
+@starting-style {
+    #more-info:popover-open{
+        capacity: 0;
+        transform: translateY(20px) , scale(.95);
+    }
+}
+
+.showList{
+    background: linear-gradient(
+     -45deg, #F4CE5F, #FF6300 );
+    width: 95%;
+    padding: 2px 0px 5px 0px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 1px 1px 1px inset;
+    position: relative;
+    left: 2%;
+    top: 8%;
+    margin: 0px;
+    
+    
+}
+
+.listDis{
+    justify-self: center;
+    font-size: 10px;
+}
+.newp{
+    display: inline-block;
+    padding: 10px;
+    text-indent: 10px ;
+    margin: 2px;
+    text-decoration: underline;
+}
+
+.delete{
+    float: right;
+    position: relative;
+    top: 10px;
+    left: -10px;
+    border: none;
+    background: red;
+    color: white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 3px;
+    margin: 0px;
+}
